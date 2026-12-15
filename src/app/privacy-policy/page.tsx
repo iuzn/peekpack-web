@@ -154,14 +154,50 @@ export default function PrivacyPolicy() {
                 </div>
                 <div className="bg-card border border-border rounded-lg p-6">
                   <h3 className="text-xl font-semibold mb-3 text-blue-600 dark:text-blue-400">
-                    🚫 No Third-Party Tracking
+                    🚫 No Tracking
                   </h3>
                   <p className="leading-relaxed">
-                    QR Engine doesn&apos;t include any third-party analytics,
-                    advertising, or tracking SDKs. We don&apos;t use Google
-                    Analytics, Facebook SDK, or any similar services.
+                    PeekPack doesn&apos;t include any analytics or tracking
+                    SDKs and never asks to track you across other apps. The
+                    only third-party service is Google AdMob, for the ads
+                    described below.
                   </p>
                 </div>
+              </div>
+            </motion.section>
+
+            <motion.section className="mb-12" variants={fadeInUp}>
+              <h2 className="text-3xl font-bold mb-6">Advertising</h2>
+              <div className="bg-card border border-border rounded-lg p-6">
+                <p className="leading-relaxed mb-4">
+                  PeekPack may show a full-screen ad between levels, served by
+                  Google AdMob. Ads are never shown during a level. Requests
+                  are non-personalised, limited to general audiences, and the
+                  app never asks for permission to track you.
+                </p>
+                <p className="leading-relaxed mb-4">
+                  To serve and measure these ads, Google may collect device
+                  information (such as the device type, operating system and
+                  an advertising-related identifier), approximate location
+                  from your IP address, and information about the ads shown and
+                  your interaction with them. This data is not linked to your
+                  identity by PeekPack and is not used to track you. Google&apos;s
+                  use of this data is described at{" "}
+                  <a
+                    href="https://policies.google.com/technologies/partner-sites"
+                    className="underline"
+                  >
+                    policies.google.com/technologies/partner-sites
+                  </a>
+                  .
+                </p>
+                <p className="leading-relaxed">
+                  In the European Economic Area, the United Kingdom and
+                  Switzerland, PeekPack asks for your consent through
+                  Google&apos;s consent message before ads are requested, and
+                  &quot;Privacy choices&quot; on the start screen lets you
+                  change your answer at any time.
+                </p>
               </div>
             </motion.section>
 
@@ -249,7 +285,8 @@ export default function PrivacyPolicy() {
                   <p className="text-muted-foreground">
                     PeekPack can function completely offline. The game
                     doesn&apos;t make any network requests for its core gameplay
-                    functionality.
+                    functionality; only the ads between levels use the
+                    network.
                   </p>
                 </div>
               </div>
@@ -261,11 +298,8 @@ export default function PrivacyPolicy() {
               </h2>
               <div className="bg-card border border-border rounded-lg p-6">
                 <p className="leading-relaxed mb-4">
-                  Given that PeekPack doesn&apos;t collect any data,
-                  there&apos;s very little that could change about this privacy
-                  policy. However, if significant changes are made to the game
-                  that would affect your privacy, this policy will be updated
-                  accordingly.
+                  If significant changes are made to the game that would affect
+                  your privacy, this policy will be updated accordingly.
                 </p>
                 <p className="leading-relaxed">
                   Any updates will be reflected on this page and in the
@@ -290,7 +324,7 @@ export default function PrivacyPolicy() {
                   <strong>Contact:</strong> Available through App Store reviews
                   or social media
                   <br />
-                  <strong>Last Updated:</strong> August 2025
+                  <strong>Last Updated:</strong> December 2026
                 </p>
               </div>
             </motion.section>
