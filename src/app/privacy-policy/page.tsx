@@ -120,7 +120,7 @@ export default function PrivacyPolicy() {
                 </div>
                 <div className="bg-card border border-border rounded-lg p-6">
                   <h3 className="text-xl font-semibold mb-3 text-red-600 dark:text-red-400">
-                    ❌ No Location Data
+                    ❌ No Location Access
                   </h3>
                   <p className="text-muted-foreground">
                     PeekPack never asks for your location. Google AdMob may
