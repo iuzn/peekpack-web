@@ -80,9 +80,10 @@ export default function PrivacyPolicy() {
                 🔒 Privacy-First Promise
               </h2>
               <p className="text-lg leading-relaxed">
-                PeekPack is designed with privacy as its foundation. Unlike
-                other mobile games, we believe your data should stay on your
-                device, always.
+                PeekPack is designed with privacy as its foundation. The game
+                itself keeps your progress on your device; the only data that
+                leaves it is what Google AdMob uses to serve the ads between
+                levels, described below.
               </p>
             </div>
 
@@ -113,8 +114,8 @@ export default function PrivacyPolicy() {
                     ❌ No Usage Analytics
                   </h3>
                   <p className="text-muted-foreground">
-                    We don&apos;t track how you use the app or what features you
-                    access.
+                    PeekPack itself doesn&apos;t collect how you use the app or
+                    what features you access.
                   </p>
                 </div>
                 <div className="bg-card border border-border rounded-lg p-6">
@@ -122,7 +123,9 @@ export default function PrivacyPolicy() {
                     ❌ No Location Data
                   </h3>
                   <p className="text-muted-foreground">
-                    We don&apos;t access or store your location information.
+                    PeekPack never asks for your location. Google AdMob may
+                    infer an approximate location from your IP address to serve
+                    ads, as described below.
                   </p>
                 </div>
               </div>
@@ -232,7 +235,7 @@ export default function PrivacyPolicy() {
               <div className="bg-card border border-border rounded-lg p-6">
                 <p className="leading-relaxed mb-4">
                   PeekPack is developed by <strong>Ibrahim Uzun</strong>, an
-                  individual iOS developer based in Istanbul, Turkey. This is
+                  individual iOS developer based in Istanbul, Türkiye. This is
                   not a corporate product with complex privacy policies and data
                   collection schemes.
                 </p>
@@ -303,9 +306,7 @@ export default function PrivacyPolicy() {
                 </p>
                 <p className="leading-relaxed">
                   Any updates will be reflected on this page and in the
-                  game&apos;s App Store listing. The game will never start
-                  collecting data without explicit user consent and clear
-                  notification.
+                  game&apos;s App Store listing.
                 </p>
               </div>
             </motion.section>
