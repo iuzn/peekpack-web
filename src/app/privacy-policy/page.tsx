@@ -173,7 +173,8 @@ export default function PrivacyPolicy() {
               <h2 className="text-3xl font-bold mb-6">Advertising</h2>
               <div className="bg-card border border-border rounded-lg p-6">
                 <p className="leading-relaxed mb-4">
-                  PeekPack may show a full-screen ad between levels, served by
+                  PeekPack may show a full-screen ad between levels and a small
+                  banner at the bottom of the start and room screens, served by
                   Google AdMob. Ads are never shown during a level. Requests
                   are non-personalised, limited to general audiences, and the
                   app never asks for permission to track you.
