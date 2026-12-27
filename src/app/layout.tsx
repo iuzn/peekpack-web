@@ -5,19 +5,17 @@ import { ThemeProvider } from "@/components/theme-provider";
 
 const inter = Inter({ subsets: ["latin"] });
 
+const title = "PeekPack: Box Packing Puzzle for iPhone";
+const description =
+  "Help the Ada family move house in 360 packing and unpacking puzzles. Play free at your own pace, with no lives or timers.";
+
 export const metadata: Metadata = {
-  title: "PeekPack - Physics-Based Casual Game for iOS",
-  description:
-    "Experience the addictive physics of falling balls that merge into larger sizes. Simple mechanics, endless fun, beautifully crafted for iOS.",
-  keywords:
-    "puzzle game, physics game, ball merging, iOS game, addictive gameplay, PeekPack",
+  title,
+  description,
   authors: [{ name: "Ibrahim Uzun" }],
-  openGraph: {
-    title: "PeekPack - Physics-Based Casual Game for iOS",
-    description:
-      "Physics-based puzzle game with ball merging mechanics for iOS devices.",
-    type: "website",
-  },
+  manifest: "/site.webmanifest",
+  itunes: { appId: "6751173624" },
+  openGraph: { title, description, type: "website" },
 };
 
 export default function RootLayout({
