@@ -81,9 +81,10 @@ export default function PrivacyPolicy() {
               </h2>
               <p className="text-lg leading-relaxed">
                 PeekPack is designed with privacy as its foundation. The game
-                itself keeps your progress on your device; the only data that
-                leaves it is what Google AdMob uses to serve the ads between
-                levels, described below.
+                itself keeps your progress on your device. Two things may leave
+                it: anonymous usage, sent to Google Analytics from version
+                2.2.1 on, which you can switch off, and what Google AdMob uses
+                to serve ads. Both are described below.
               </p>
             </div>
 
@@ -103,19 +104,21 @@ export default function PrivacyPolicy() {
                 </div>
                 <div className="bg-card border border-border rounded-lg p-6">
                   <h3 className="text-xl font-semibold mb-3 text-red-600 dark:text-red-400">
-                    ❌ No Game Data
+                    ❌ No Saved Progress
                   </h3>
                   <p className="text-muted-foreground">
-                    Your high scores and game progress never leave your device.
+                    Your saved stars and rooms stay on your device. Anonymous
+                    usage tells us how a level ended, not who played it.
                   </p>
                 </div>
                 <div className="bg-card border border-border rounded-lg p-6">
                   <h3 className="text-xl font-semibold mb-3 text-red-600 dark:text-red-400">
-                    ❌ No Usage Analytics
+                    ❌ No Advertising Identifier
                   </h3>
                   <p className="text-muted-foreground">
-                    PeekPack itself doesn&apos;t collect how you use the app or
-                    what features you access.
+                    PeekPack&apos;s anonymous usage never contains Apple&apos;s
+                    advertising identifier, and PeekPack never asks to track
+                    you.
                   </p>
                 </div>
                 <div className="bg-card border border-border rounded-lg p-6">
@@ -123,9 +126,9 @@ export default function PrivacyPolicy() {
                     ❌ No Location Access
                   </h3>
                   <p className="text-muted-foreground">
-                    PeekPack never asks for your location. Google AdMob may
-                    infer an approximate location from your IP address to serve
-                    ads, as described below.
+                    PeekPack never asks for your location. Google may infer an
+                    approximate location from your IP address, for anonymous
+                    usage and to serve ads, as described below.
                   </p>
                 </div>
               </div>
@@ -151,8 +154,8 @@ export default function PrivacyPolicy() {
                   </h3>
                   <p className="leading-relaxed">
                     Your high scores, game settings, and progress are stored
-                    only in your device&apos;s local storage. Nothing is
-                    uploaded to any servers or cloud services.
+                    only in your device&apos;s local storage. Your saved game is
+                    not uploaded to any server or cloud service.
                   </p>
                 </div>
                 <div className="bg-card border border-border rounded-lg p-6">
@@ -160,12 +163,49 @@ export default function PrivacyPolicy() {
                     🚫 No Tracking
                   </h3>
                   <p className="leading-relaxed">
-                    PeekPack doesn&apos;t include any analytics or tracking
-                    SDKs and never asks to track you across other apps. The
-                    only third-party service is Google AdMob, for the ads
-                    described below.
+                    PeekPack never asks to track you across other apps. It uses
+                    two third-party services, both from Google: Google
+                    Analytics for anonymous usage and Google AdMob for ads,
+                    both described below.
                   </p>
                 </div>
+              </div>
+            </motion.section>
+
+            <motion.section className="mb-12" variants={fadeInUp}>
+              <h2 className="text-3xl font-bold mb-6">Anonymous usage</h2>
+              <div className="bg-card border border-border rounded-lg p-6">
+                <p className="leading-relaxed mb-4">
+                  From version 2.2.1 on, PeekPack sends anonymous usage to
+                  Google Analytics (through Google&apos;s Firebase), so that we
+                  can see what is played and where people stop: that a level was
+                  started or ended, whether it was won, its stars, number of
+                  drops and tries, that a hint or an ad was shown, that an ad was
+                  tapped, and that the purchase was started, completed or
+                  restored. With it go a random number made for this
+                  installation, the device model, the system and app version, the
+                  language, and an approximate location that Google derives from
+                  the IP address. No name, no email address, no account, no
+                  advertising identifier, and nothing is used to track you or to
+                  choose ads.
+                </p>
+                <p className="leading-relaxed mb-4">
+                  You can switch this off or on at any time on the first screen,
+                  with &quot;Sharing anonymous usage&quot;. In the European Union,
+                  the European Economic Area, the United Kingdom and Switzerland,
+                  and wherever the country is not known, PeekPack asks first and
+                  sends nothing before you say yes.
+                </p>
+                <p className="leading-relaxed">
+                  How Google handles this data is described at{" "}
+                  <a
+                    href="https://policies.google.com/privacy"
+                    className="underline"
+                  >
+                    policies.google.com/privacy
+                  </a>
+                  .
+                </p>
               </div>
             </motion.section>
 
@@ -215,8 +255,8 @@ export default function PrivacyPolicy() {
                     📱 Device Storage Access
                   </h3>
                   <p className="text-muted-foreground">
-                    Required for saving high scores and game settings locally.
-                    All game data is processed locally and never transmitted.
+                    Used for saving your progress and game settings locally.
+                    Your saved game is never transmitted.
                   </p>
                 </div>
                 <div className="bg-card border border-border rounded-lg p-6">
@@ -237,8 +277,7 @@ export default function PrivacyPolicy() {
                 <p className="leading-relaxed mb-4">
                   PeekPack is developed by <strong>Ibrahim Uzun</strong>, an
                   individual iOS developer based in Istanbul, Türkiye. This is
-                  not a corporate product with complex privacy policies and data
-                  collection schemes.
+                  not a corporate product with complex privacy policies.
                 </p>
                 <p className="leading-relaxed mb-4">
                   As an individual developer, I believe in creating software
@@ -289,8 +328,8 @@ export default function PrivacyPolicy() {
                   <p className="text-muted-foreground">
                     PeekPack can function completely offline. The game
                     doesn&apos;t make any network requests for its core gameplay
-                    functionality; only the ads between levels use the
-                    network.
+                    functionality; only anonymous usage, the ads and the
+                    purchase use the network.
                   </p>
                 </div>
               </div>
