@@ -62,7 +62,7 @@ export default function TermsOfService() {
                 PeekPack is a packing and unpacking puzzle game for iPhone. It is
                 free to download, shows ads and offers an optional one-time
                 purchase that removes them. The game can be played offline; only
-                the ads use the network.
+                anonymous usage, the ads and the purchase use the network.
               </p>
             </section>
 
@@ -87,8 +87,9 @@ export default function TermsOfService() {
             <section>
               <h2 className="text-2xl font-bold mb-4">Privacy</h2>
               <p className="text-muted-foreground leading-relaxed">
-                Your game progress stays on your device. What Google AdMob uses
-                to serve ads is described in our{" "}
+                Your game progress stays on your device. Anonymous usage, which
+                you can switch off, and what Google AdMob uses to serve ads are
+                described in our{" "}
                 <Link
                   href="/privacy-policy"
                   className="text-blue-500 hover:underline"
