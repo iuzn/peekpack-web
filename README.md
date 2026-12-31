@@ -77,7 +77,8 @@ The landing page showcases 4 main game features:
 
 The site includes a comprehensive privacy policy at `/privacy-policy` that explains:
 
-- No data collection or tracking
+- What anonymous usage (Google Analytics) and ads (Google AdMob) send, and how to switch usage off
+- No tracking across apps
 - 100% local processing
 - Offline-first functionality
 - Individual developer transparency
