@@ -336,6 +336,20 @@ export default function PrivacyPolicy() {
             </motion.section>
 
             <motion.section className="mb-12" variants={fadeInUp}>
+              <h2 className="text-3xl font-bold mb-6">On Android</h2>
+              <div className="bg-card border border-border rounded-lg p-6">
+                <p className="leading-relaxed">
+                  PeekPack for Android, version 2.2.0, has no ads, no purchases
+                  and no usage statistics, and it sends nothing. Your stars,
+                  rooms and settings stay on your phone; if you back up your
+                  phone, the backup may hold a copy, in your own account. The
+                  parts of this page about Google Analytics and AdMob are about
+                  the iPhone version.
+                </p>
+              </div>
+            </motion.section>
+
+            <motion.section className="mb-12" variants={fadeInUp}>
               <h2 className="text-3xl font-bold mb-6">
                 Changes to This Policy
               </h2>
@@ -365,7 +379,7 @@ export default function PrivacyPolicy() {
                   <strong>Contact:</strong> Available through App Store reviews
                   or social media
                   <br />
-                  <strong>Last Updated:</strong> December 2026
+                  <strong>Last Updated:</strong> January 2027
                 </p>
               </div>
             </motion.section>
